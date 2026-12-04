@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.15.9"
+  version: "0.15.10"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/curies/curies-${{ version }}.tar.gz
-  sha256: 399b6312307e84f1888046a1f75b3ef7e48d70d68f9258447331152a26a721be
+  sha256: c4b640032245e61263550f0a39be77d0c383ea99098a97676f8e679aa6948fd7
 
 build:
   number: 0
